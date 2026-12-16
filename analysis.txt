@@ -1,0 +1,30 @@
+seeds 20 results 270000
+  str  STRUCT FIXED 34.8%  LEARN 48.3%  NOFEED 47.8%  SHUFFLED 27.5%  TEACHER 59.5%  | wrong answers, LEARN 11.4%
+  str  HIER   FIXED 25.9%  LEARN 40.0%  NOFEED 40.8%  SHUFFLED 20.7%  TEACHER 54.0%  | wrong answers, LEARN 10.8%
+  str  FLAT   FIXED 46.7%  LEARN 48.7%  NOFEED 52.2%  SHUFFLED 38.4%  TEACHER 57.2%  | wrong answers, LEARN 11.6%
+  grid STRUCT FIXED 37.3%  LEARN 50.0%  NOFEED 51.8%  SHUFFLED 33.2%  TEACHER 59.2%  | wrong answers, LEARN 17.7%
+  grid HIER   FIXED 34.6%  LEARN 47.4%  NOFEED 49.2%  SHUFFLED 28.9%  TEACHER 60.1%  | wrong answers, LEARN 16.4%
+  grid FLAT   FIXED 45.2%  LEARN 50.0%  NOFEED 51.9%  SHUFFLED 45.2%  TEACHER 53.5%  | wrong answers, LEARN 17.3%
+  seq  STRUCT FIXED 10.9%  LEARN 20.2%  NOFEED 21.9%  SHUFFLED 6.5%  TEACHER 36.6%  | wrong answers, LEARN 3.5%
+  seq  HIER   FIXED 7.5%  LEARN 15.8%  NOFEED 17.8%  SHUFFLED 4.8%  TEACHER 39.7%  | wrong answers, LEARN 2.0%
+  seq  FLAT   FIXED 15.5%  LEARN 10.5%  NOFEED 13.0%  SHUFFLED 11.8%  TEACHER 15.5%  | wrong answers, LEARN 2.3%
+PLANNED
+  H1 text: +13.8 points [+11.8, +15.8], seeds 20 up 0 down, p 1.9e-06, operations 0.79x, Holm p 7.6e-06 => SUPPORTED
+  H2 grids: +12.7 points [+10.2, +15.1], seeds 19 up 1 down, p 4e-05, operations 0.75x, Holm p 8e-05 => SUPPORTED
+  H3 sequences (new domain): +8.8 points [+7.3, +10.1], seeds 20 up 0 down, p 1.9e-06, operations 0.92x, Holm p 7.6e-06 => SUPPORTED
+  R1 recursion, all domains: -1.3 points [-2.4, -0.2], seeds 7 up 13 down, p 0.26, operations 1.00x, Holm p 0.26 => REVERSED
+SECONDARY, no verdicts
+  str  recursion: LEARN - NOFEED -0.1 points [-2.0, +1.7], seeds 9 up 11 down, p 0.82, operations 0.97x
+  str  nothing shared: LEARN - FIXED +1.9 points [-0.1, +3.9], seeds 16 up 3 down, p 0.0044, operations 0.90x
+  str  shuffled lessons: SHUFFLED - FIXED -6.2 points [-7.7, -4.8], seeds 1 up 19 down, p 4e-05, operations 1.04x
+  str  room left to teacher: TEACHER - LEARN +12.6 points [+10.5, +14.6], seeds 20 up 0 down, p 1.9e-06, operations 0.88x
+  grid recursion: LEARN - NOFEED -1.8 points [-3.7, -0.1], seeds 8 up 12 down, p 0.5, operations 1.01x
+  grid nothing shared: LEARN - FIXED +4.8 points [+3.5, +6.0], seeds 17 up 2 down, p 0.00073, operations 0.90x
+  grid shuffled lessons: SHUFFLED - FIXED -4.9 points [-6.8, -3.0], seeds 3 up 16 down, p 0.0044, operations 1.13x
+  grid room left to teacher: TEACHER - LEARN +11.0 points [+8.9, +13.1], seeds 20 up 0 down, p 1.9e-06, operations 0.86x
+  seq  recursion: LEARN - NOFEED -1.9 points [-2.7, -1.0], seeds 3 up 17 down, p 0.0026, operations 1.01x
+  seq  nothing shared: LEARN - FIXED -5.0 points [-6.0, -4.0], seeds 0 up 20 down, p 1.9e-06, operations 1.04x
+  seq  shuffled lessons: SHUFFLED - FIXED -3.6 points [-4.7, -2.5], seeds 2 up 18 down, p 0.0004, operations 1.03x
+  seq  room left to teacher: TEACHER - LEARN +20.2 points [+18.7, +21.5], seeds 20 up 0 down, p 1.9e-06, operations 0.84x
+  by quarter of the stream: FIXED 28.0% 26.1% 24.3% 22.4%; LEARN 36.0% 39.0% 37.0% 35.7%; NOFEED 36.1% 40.2% 38.7% 37.9%; SHUFFLED 25.3% 20.6% 18.3% 17.0%; TEACHER 46.3% 55.5% 53.2% 51.1%
+  learning time, all arms: 7.2 CPU seconds
