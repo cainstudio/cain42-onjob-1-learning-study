@@ -19,4 +19,5 @@ with tempfile.TemporaryDirectory() as t:
 R = open('README.md').read().replace('*', '')
 for n, d, lo, hi, u, v, x in re.findall(r'^  (H\d|R1)[^:]*: (\S+) points \[(\S+), (\S+)\], seeds (\d+) up (\d+) down, p \S+, operations (\S+)x, Holm', o, re.M): say(f'{d} [{lo}, {hi}] | {u} / {v} | {x}x' in R, 'README ' + n)
 for d, w, *p in re.findall(r'^  (\w+)\s+(STRUCT|HIER|FLAT)\s+FIXED (\S+)  LEARN (\S+)  NOFEED (\S+)  SHUFFLED (\S+)  TEACHER (\S+)', o, re.M): say(f'| {d} | {w} | ' + ' | '.join(p) + ' |' in R, f'README {d} {w}')
+if '--full' not in sys.argv: print('NOTE: only seed 1001 was replayed. A changed verdict in another seed can go unnoticed if the manifest was changed too; use --full to check every result.')
 print('OVERALL', 'FAIL' if bad else 'PASS'); sys.exit(bool(bad))

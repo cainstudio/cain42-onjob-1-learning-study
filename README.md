@@ -60,4 +60,6 @@ python3 -B verify.py          # standard library only, a few minutes
 python3 -B verify.py --full   # replays all 270,000 results
 ./run.sh                      # reruns everything (hours)
 ```
+The quick check replays one seed of the 20. In our tamper test it missed a single altered verdict in another seed once the manifest had been updated to match, because one answer in 270,000 does not move the rounded results. The replay that `--full` runs on every result does catch it.
+
 `progress/` holds the 102 runs published while the study was still running. The verifier confirms they did not change.
